@@ -25,13 +25,13 @@ We compared STRIDE against standard algorithms on urban routes.
 
 | Metric | Traditional Dijkstra | STRIDE (Our AI) | Improvement |
 | :--- | :--- | :--- | :--- |
-| **Avg Travel Time** | 18.12 min | ~10.58 min | **~42% Faster** 🚀 |
+| **Avg Travel Time** | 18.12 min | ~10.58 min | **~42% Faster**  |
 | **Avg Speed** | ~9.62 km/h | ~23.92 km/h | **2.5x Speedup** |
 | **Routing Strategy** | Static Distance | Dynamic Traffic | Adaptive |
 
 > *STRIDE successfully avoids major congestion bottlenecks that trap standard GPS algorithms, opting for slightly longer but significantly faster routes.*
 
-### 2. Multi-Vehicle Analysis 🚑
+### 2. Multi-Vehicle Analysis 
 STRIDE adapts its routing logic based on vehicle constraints (e.g., turn radius, emergency status).
 
 | Vehicle Profile | Time (min) | Dist (km) | Strategy | Notes |
